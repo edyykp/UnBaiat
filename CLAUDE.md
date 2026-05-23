@@ -3,6 +3,9 @@
 # Referenced files
 
 Please refer to the ./docs/CLAUDE-UXUI.md file for more UX/UI details too.
+Please refer to the ./docs/ARCHITECTURE.md for architectural decisions.
+Please refer to the ./docs/API_CONTRACT.md file for API contracts.
+Please refer to the ./docs/NON_NEGOTIABLES.md file for more rules.
 
 # Project Overview
 
