@@ -1,0 +1,103 @@
+# .claudeignore
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Expo / React Native
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+*.keystore
+*.jks
+local.properties
+
+# iOS
+ios/build/
+ios/Pods/
+*.xcworkspace
+DerivedData/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+build/
+tmp/
+temp/
+.cache/
+
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# Docker
+docker-data/
+
+# Firebase / Google Services
+google-services.json
+GoogleService-Info.plist
+
+# Sentry
+.sentryclirc
+
+# Certificates / secrets
+*.pem
+*.key
+*.crt
+*.p12
+
+# Uploads / media cache
+uploads/
+media/
+cache/
+
+# Generated files
+*.apk
+*.aab
+*.ipa
+
+# Test artifacts
+artifacts/
+playwright-report/
+test-results/
+
+# Claude-specific
+.claude/
+claude-debug.log
+
+# Misc
+*.tmp
+*.bak
+*.backup
